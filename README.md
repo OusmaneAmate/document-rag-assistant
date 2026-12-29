@@ -38,7 +38,7 @@ The initial implementation focuses on scientific documents related to dimensiona
 | API Integration | OpenAI Python SDK |
 | Web Interface | Streamlit |
 | Numerical Computing | NumPy |
-| Evaluation | Python, Precision@k, MRR |
+| Evaluation | Precision@k, MRR |
 
 ## 3. Usage Example
 
